@@ -2,8 +2,6 @@
 
 Shecan for Mac is a lightweight, modern menu bar application that makes it incredibly easy to enable or disable the Shecan DNS service on your Mac. Built with SwiftUI for macOS 14.0+.
 
-![Shecan for Mac Logo](Shecan/Assets.xcassets/AppIcon.appiconset/icon_512x512@2x.png)
-
 ## Features
 
 *   **1-Click Enable/Disable**: Toggle Shecan DNS from your menu bar instantly.
